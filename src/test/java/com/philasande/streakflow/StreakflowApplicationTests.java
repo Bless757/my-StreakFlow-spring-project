@@ -1,0 +1,13 @@
+package com.philasande.streakflow;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class StreakflowApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
