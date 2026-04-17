@@ -20,7 +20,7 @@ public class OpenApiConfig {
                         .version("1.0.0")
                         .contact(new Contact()
                                 .name("Philasande Gumede")
-                                .email("your.email@example.com"))  // Change if you want
+                                .email("your.email@example.com")) 
                         .license(new License()
                                 .name("MIT License")
                                 .url("https://opensource.org/licenses/MIT"))

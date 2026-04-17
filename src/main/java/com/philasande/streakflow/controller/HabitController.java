@@ -15,18 +15,18 @@ public class HabitController {
 
     private final HabitRepository habitRepository;
 
-    // Constructor injection
+   
     public HabitController(HabitRepository habitRepository) {
         this.habitRepository = habitRepository;
     }
 
-    // Get all habits
+    
     @GetMapping
     public List<Habit> getAllHabits() {
         return habitRepository.findAll();
     }
 
-    // Health check endpoint
+    
     @GetMapping("/health")
     public String healthCheck() {
         long count = habitRepository.count();
@@ -34,13 +34,13 @@ public class HabitController {
                "Total habits tracked: " + count;
     }
 
-    // Create a new habit
+    
     @PostMapping
     public Habit createHabit(@RequestBody Habit habit) {
         return habitRepository.save(habit);
     }
 
-    // Mark habit as completed today
+    
     @PostMapping("/{id}/complete")
     public ResponseEntity<String> completeHabit(@PathVariable Long id) {
         return habitRepository.findById(id)
@@ -61,7 +61,7 @@ public class HabitController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    // Delete a habit
+    
     @DeleteMapping("/{id}")
     public ResponseEntity<String> deleteHabit(@PathVariable Long id) {
         if (habitRepository.existsById(id)) {

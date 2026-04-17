@@ -26,7 +26,7 @@ public class Habit {
     private int currentStreak = 0;
     private int longestStreak = 0;
 
-    // Default constructor required by JPA
+    
     public Habit() {}
 
     public Habit(String name, String description) {
@@ -44,7 +44,7 @@ public class Habit {
         }
     }
 
-    // Getters and Setters
+    
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
